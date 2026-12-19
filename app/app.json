@@ -1,0 +1,13 @@
+
+{
+  "expo": {
+    "name": "Secr3t",
+    "slug": "secr3t",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.secr3t.assistant"
+    }
+  }
+}
